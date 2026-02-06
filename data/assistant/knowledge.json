@@ -1,0 +1,44 @@
+{
+  "documents": [
+    {
+      "slug": "profile",
+      "title": "Profile Overview",
+      "section": "profile",
+      "source": "portfolio",
+      "url": "https://example.com",
+      "content": "Tejas Pawar is an AI Systems Engineer focused on building production-ready machine learning systems. He designs structured AI architectures where deterministic logic, data pipelines, and LLM components integrate seamlessly. He specializes in backend AI systems using Python, FastAPI, Docker, and cloud deployment, transforming ML concepts into scalable applications."
+    },
+    {
+      "slug": "availability",
+      "title": "Availability",
+      "section": "availability",
+      "source": "portfolio",
+      "url": "https://example.com",
+      "content": "Location: Newark, DE. Open to full-time opportunities. Timezone: ET (UTC-5)."
+    },
+    {
+      "slug": "skills",
+      "title": "Core Skills",
+      "section": "skills",
+      "source": "portfolio",
+      "url": "https://example.com",
+      "content": "Core strengths: LLM orchestration, data pipelines, FastAPI, Docker, Python. Experienced in production ML systems, evaluation, and deployment workflows."
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "section": "contact",
+      "source": "portfolio",
+      "url": "https://example.com",
+      "content": "Email: hello@example.com. Resume: /resume.pdf. GitHub: https://github.com/. LinkedIn: https://linkedin.com/."
+    },
+    {
+      "slug": "faq",
+      "title": "Recruiter FAQ",
+      "section": "faq",
+      "source": "portfolio",
+      "url": "https://example.com",
+      "content": "If asked about current focus: building production AI platforms, scalable data pipelines, and LLM tooling. If asked about roles: AI Systems Engineer / Backend AI Engineer / ML Systems roles."
+    }
+  ]
+}
